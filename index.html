@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div id="main">
+        <h1>Sticky Notes</h1>
+        <div class="notes"></div>
+        <textarea id="notes" rows="2" cols="20" placeholder="Type a new note"></textarea>
+        <button id="btn" type="button">+</button>
+        
+        </div>
+        
+        <script>
+              const text=document.getElementById("notes")
+              const btn=document.getElementById("btn");
+              let count=0;
+              const list=document.querySelector(".notes")
+              btn.addEventListener("click",(event)=>{
+                    let msg=text.value.trim();
+                    if (msg === "") {
+                       alert("Please enter a note");
+                       return;
+                    }
+                    let newNotes=document.createElement('div')
+                    let pele=document.createElement('p')
+                    pele.textContent=msg;
+                    let delbtn=document.createElement('button')
+                    delbtn.type="button"
+                    delbtn.textContent="x"
+                    delbtn.classList.add("delbtn")
+                    if(count%2==0){
+                        newNotes.style.backgroundColor="white"
+                    }else{
+                        newNotes.style.backgroundColor="gold";
+                    }
+                    newNotes.appendChild(delbtn)
+                    newNotes.appendChild(pele);  
+                    newNotes.classList.add("note");
+                    list.appendChild(newNotes)
+                    delbtn.addEventListener("click",()=>{
+                        newNotes.remove();
+                    })
+                    text.value=""
+                    count++;
+              })
+
+        </script>
+    </body>
+    
+
+</html>

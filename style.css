@@ -1,0 +1,82 @@
+body{
+    font-family:Arial, sans-serif;
+    
+}
+#main{
+   background-color:#f1f1f1;
+   border-radius:10px;
+   text-align:center;
+   box-shadow: 0px 0px 15px gray;
+   margin:40px auto;
+   padding:20px;
+   box-sizing:border-box;
+   width:80%;
+   min-height: 580px;
+   position:relative;
+  
+}
+h1 {
+    font-family: 'DM Serif';
+    color: peru;
+    margin-bottom: 25px;
+}
+.notes{
+    display: flex;
+    flex-wrap:wrap;
+    border-radius:5px;
+    width:90%;
+    margin:auto;
+    justify-content:center;    
+    
+}
+.note{
+    border-radius:5px;
+    text-align:center;
+    padding: 15px;
+    margin:10px;
+    box-sizing: border-box;
+    height:130px;
+    width:180px;
+    align-items:center;
+    position:relative;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.note p{
+    margin:0;
+    text-align: left;
+    overflow-wrap: anywhere;
+
+}
+.delbtn{
+   
+   position:absolute;
+   top:8px;
+   right:5px;
+   cursor: pointer;
+   background-color:#e54b3a;
+   border-radius:5px;
+   outline:none;
+   color:white;
+   border:none;
+
+
+}
+textarea{
+  background-color:yellowgreen;
+  padding:20px;
+  min-height:10px;
+  position:relative;
+  text-align:center;
+  outline:none;
+  border:none;
+  border-radius:10px;
+}
+#btn{
+  color:white;
+  outline:none;
+  border:none;
+  padding:1px 3px;
+  background-color:palevioletred;
+  border-radius:5px;
+  
+}
